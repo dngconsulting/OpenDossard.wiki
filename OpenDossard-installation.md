@@ -21,7 +21,8 @@ Install a server From scratch:
    stable"`
 * `sudo apt-get install docker-ce docker-ce-cli containerd.io`
 * Test that Docker is OK `sudo docker run hello-world`(should display hello docker!)
-
+Install Docker Compose
+*`sudo curl -L "https://github.com/docker/compose/releases/download/1.25.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
 Docker compose the project. 
 
 * `docker-compose -f docker-compose.prod.yml build --force-rm --parallel`
