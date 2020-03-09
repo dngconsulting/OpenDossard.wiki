@@ -27,3 +27,10 @@ Docker compose the project.
 
 * `docker-compose -f docker-compose.prod.yml build --force-rm --parallel`
 * `docker-compose -f docker-compose.prod.yml up --force-recreate --remove-orphans`
+
+SSL configuration
+* Copy SSL lets encrypt files into config folder 
+
+Postgres DB Data
+* Import Postgres data into volume mount point 
+
